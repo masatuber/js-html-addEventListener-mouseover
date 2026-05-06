@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>index</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    #hoverBox {
+      width: 200px;
+      height: 200px;
+      background-color: lightblue;
+    }
+  </style>
+</head>
+<body>
+  <p>indexマウスオーバーイベント</p>
+  <div id="hoverBox">マウスを乗せてください </div>
+  <script>
+    var box = document.getElementById("hoverBox");
+    box.addEventListener("mouseover", function() {
+      box.style.backgroundColor = "orange";
+    });
+    box.addEventListener("mouseout", function() {
+      box.style.backgroundColor = "lightblue";
+    });
+  </script>
+</body>
+</html>
